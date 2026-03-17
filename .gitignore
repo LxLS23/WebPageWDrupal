@@ -1,0 +1,67 @@
+}# =========================
+# Drupal Core & Dependencies
+# =========================
+/web/core/
+/vendor/
+/web/vendor/
+
+# =========================
+# Composer
+# =========================
+composer.phar
+
+# =========================
+# Config files sensibles
+# =========================
+/web/sites/*/settings.php
+/web/sites/*/settings.local.php
+/web/sites/*/services.yml
+
+# =========================
+# Archivos generados / subidos
+# =========================
+/web/sites/*/files/
+/web/sites/*/private/
+/web/sites/*/translations/
+
+# =========================
+# Config export (opcional)
+# =========================
+# Si usas config export, comenta esta línea
+# /config/sync/
+
+# =========================
+# Logs y temporales
+# =========================
+*.log
+*.tmp
+*.cache
+
+# =========================
+# Sistema operativo
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# IDEs / editores
+# =========================
+.vscode/
+.idea/
+
+# =========================
+# Node (si usas frontend tools)
+# =========================
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# =========================
+# PHPUnit
+# =========================
+/web/sites/simpletest/browser_output/
+
+# =========================
+# Otros
+# =========================
+.env
